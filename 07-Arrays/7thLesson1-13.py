@@ -9,6 +9,7 @@ sum=0
 
 for i in range(len(product_prices)):
     sum= sum + product_prices[i]*product_quantities[i]
+    sum= round(sum,2)
 
 print(" The value of all the goods available in the store:", sum)
 
